@@ -11,6 +11,10 @@ recorded at the top of each entry.
 
 ## [Unreleased]
 
+## [0.0.5] - 2026-11-29
+
+Pinned by cultivars 1.0.0a8.
+
 ### Added
 
 - `cultivars_engine.warnings`, the warning hierarchy. `CultivarsWarning`
